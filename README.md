@@ -22,6 +22,7 @@ A web-based tool for evaluating the accuracy and repeatability of laser position
 ### Use the online version
 
 Open the [live application](https://accuracy-and-repetability-tools.netlify.app/) in a modern web browser.
+![alt text](image.png)
 
 ### Run locally
 
