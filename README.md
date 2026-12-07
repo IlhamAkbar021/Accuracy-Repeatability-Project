@@ -2,10 +2,6 @@
 
 A web-based tool for evaluating the accuracy and repeatability of laser positioning systems from captured images and coordinate data.
 
-## Live Demo
-
-[Open the application](https://accuracy-and-repetability-tools.netlify.app/)
-
 ## What it does
 
 - Detects laser points from uploaded images
@@ -19,23 +15,8 @@ A web-based tool for evaluating the accuracy and repeatability of laser position
 
 ## Getting Started
 
-### Use the online version
-
-Open the [live application](https://accuracy-and-repetability-tools.netlify.app/) in a modern web browser.
+Open the [application](https://accuracy-and-repetability-tools.netlify.app/) in a modern web browser.
 <img width="1923" height="968" alt="image" src="https://github.com/user-attachments/assets/7f1b940b-7882-43d0-a95f-7bcdf92bc462" />
-
-
-### Run locally
-
-Clone the repository and start a local web server from the project folder:
-
-```bash
-git clone https://github.com/IlhamAkbar021/Accuracy-Repeatability-PP-team.git
-cd Accuracy-Repeatability-PP-team
-python3 -m http.server 8000
-```
-
-Then open [http://localhost:8000](http://localhost:8000).
 
 ## Basic Workflow
 
