@@ -1,0 +1,69 @@
+{
+  "model": "standard",
+  "board": {
+    "inner_corners": [
+      8,
+      5
+    ],
+    "square_size": 30.0,
+    "square_unit": "mm"
+  },
+  "image_size": [
+    640,
+    480
+  ],
+  "camera_matrix": [
+    [
+      511.0224950139733,
+      0.0,
+      308.52242596390255
+    ],
+    [
+      0.0,
+      513.3465333584427,
+      243.99192000797927
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    0.0950613037553186,
+    -0.22305063696834473,
+    -0.0011506963410068923,
+    0.000531379629337284,
+    0.14442142172574862
+  ],
+  "rms_reprojection_error_px": 0.14702399369643038,
+  "views_used": 26,
+  "source_images": [
+    "calibration_photos/calibration_000.jpg",
+    "calibration_photos/calibration_001.jpg",
+    "calibration_photos/calibration_002.jpg",
+    "calibration_photos/calibration_003.jpg",
+    "calibration_photos/calibration_004.jpg",
+    "calibration_photos/calibration_005.jpg",
+    "calibration_photos/calibration_006.jpg",
+    "calibration_photos/calibration_007.jpg",
+    "calibration_photos/calibration_008.jpg",
+    "calibration_photos/calibration_009.jpg",
+    "calibration_photos/calibration_010.jpg",
+    "calibration_photos/calibration_011.jpg",
+    "calibration_photos/calibration_012.jpg",
+    "calibration_photos/calibration_013.jpg",
+    "calibration_photos/calibration_014.jpg",
+    "calibration_photos/calibration_015.jpg",
+    "calibration_photos/calibration_016.jpg",
+    "calibration_photos/calibration_017.jpg",
+    "calibration_photos/calibration_018.jpg",
+    "calibration_photos/calibration_019.jpg",
+    "calibration_photos/calibration_020.jpg",
+    "calibration_photos/calibration_021.jpg",
+    "calibration_photos/calibration_022.jpg",
+    "calibration_photos/calibration_023.jpg",
+    "calibration_photos/calibration_024.jpg",
+    "calibration_photos/calibration_025.jpg"
+  ]
+}
