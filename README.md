@@ -5,6 +5,8 @@ Browser-based tool for detecting laser points in coordinate-paper images and mea
 ## Live application
 
 [Open the deployed web application](https://accuracy-and-repetability-tools.netlify.app/)
+<img width="1921" height="956" alt="image" src="https://github.com/user-attachments/assets/01e16200-bafd-4ba9-88ca-7c754eeee1b2" />
+
 
 ## Features
 
